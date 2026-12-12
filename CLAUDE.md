@@ -280,6 +280,21 @@ Enforced via `.editorconfig`:
 
 PRs must pass: Build & Test (DebugOpt on Ubuntu), Test Packaging, YAML Linter, RGA/RSI/map validators.
 
+## NEVER write to Goob-Station upstream (hard rule)
+
+This repo is a fork. `upstream` (Goob-Station/Goob-Station) is **read-only**: fetch and merge from it, never push, open PRs or issues, comment, review or merge there. On 2026-12-12 the T3 `pull_request_create` tool opened our sync PR on Goob (#7637) because it resolves the fork parent. The guards below enforce the rule, so leave them in place:
+
+| Guard | Where | Effect |
+|---|---|---|
+| PreToolUse hook | `.claude/hooks/block_upstream_writes.py`, wired in `.claude/settings.json` | Denies `gh pr/issue/release/repo <write>` and write-style `gh api` calls that don't name `TheLacrox/Estacion-Capibara`, any of those naming Goob, `git push upstream`, every T3 `pull_request_create` call, and T3 PR/issue writes pointing at Goob |
+| Deny rule | `.claude/settings.json` → `permissions.deny` | `mcp__t3-code__pull_request_create`, `Bash(git push upstream:*)` |
+| `gh repo set-default TheLacrox/Estacion-Capibara` | local git config (`remote.origin.gh-resolved`) | bare `gh pr create` targets the fork, not Goob |
+| `git remote set-url --push upstream NO_PUSH__...` | local git config | `git push upstream` fails |
+
+The last two are local config. Re-run them on a fresh clone.
+
+How to open a PR: `gh pr create --repo TheLacrox/Estacion-Capibara --base master --head <branch> ...`, then link it with `link_pull_requests`. If a hook blocks a command, fix the command: don't weaken, bypass or delete the hook. If something ever lands on Goob by mistake, close it at once and tell the user.
+
 ## Branch Protection (master)
 
 `master` is protected on GitHub (set via `gh api PUT /repos/.../branches/master/protection`). To change rules, edit that protection object — not the repo settings UI blindly.
