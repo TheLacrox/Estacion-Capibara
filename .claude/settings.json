@@ -2,6 +2,27 @@
   "permissions": {
     "allow": [
       "Bash(python extract_missing_entities.py:*)"
+    ],
+    "deny": [
+      "mcp__t3-code__pull_request_create",
+      "Bash(git push upstream:*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|mcp__t3-code__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/block_upstream_writes.py\"",
+            "shell": "bash",
+            "onFailure": "block",
+            "timeout": 10,
+            "statusMessage": "Checking for writes to Goob upstream"
+          }
+        ]
+      }
     ]
   },
   "enabledPlugins": {
