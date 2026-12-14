@@ -114,3 +114,45 @@ ent-BorgChassisServiceRover = ciborg de servicio rover
 
 ent-BorgChassisSEC = cyborg S.E.C.
     .desc = Un cyborg de aplicación de seguridad, construido a propósito para hacer cumplir la Ley Espacial.
+
+ent-BorgChassisGenericBugborg = ciborg genérico bicho
+    .desc = Un híbrido hombre-máquina que asiste en las actividades de la estación. Les encanta que les pidan que repitan sus leyes una y otra vez.
+
+ent-BorgChassisMiningBugborg = ciborg minero bicho
+    .desc = Un híbrido hombre-máquina que asiste en las actividades de la estación. Les encanta que les pidan que repitan sus leyes una y otra vez.
+
+ent-BorgChassisMiningBugborgBag = ciborg minero bicho con bolsa
+    .desc = Un híbrido hombre-máquina que asiste en las actividades de la estación. Les encanta que les pidan que repitan sus leyes una y otra vez.
+
+ent-BorgChassisEngineerBugborg = ciborg ingeniero bicho
+    .desc = Un híbrido hombre-máquina que asiste en las actividades de la estación. Les encanta que les pidan que repitan sus leyes una y otra vez.
+
+ent-BorgChassisEngineerBugborgBag = ciborg ingeniero bicho
+    .desc = Un híbrido hombre-máquina que asiste en las actividades de la estación. Les encanta que les pidan que repitan sus leyes una y otra vez.
+
+ent-BorgChassisEngineerBugborgAtmos = ciborg ingeniero bicho
+    .desc = Un híbrido hombre-máquina que asiste en las actividades de la estación. Les encanta que les pidan que repitan sus leyes una y otra vez.
+
+ent-BorgChassisEngineerBugborgAtmosBag = ciborg ingeniero bicho
+    .desc = Un híbrido hombre-máquina que asiste en las actividades de la estación. Les encanta que les pidan que repitan sus leyes una y otra vez.
+
+ent-BorgChassisJanitorBugborg = ciborg conserje bicho
+    .desc = Un híbrido hombre-máquina que asiste en las actividades de la estación. Les encanta que les pidan que repitan sus leyes una y otra vez.
+
+ent-BorgChassisJanitorBugborgCentipede = ciborg conserje ciempiés bicho
+    .desc = Un híbrido hombre-máquina que asiste en las actividades de la estación. Les encanta que les pidan que repitan sus leyes una y otra vez.
+
+ent-BorgChassisMedicalBugborg = ciborg médico bicho
+    .desc = Un híbrido hombre-máquina que asiste en las actividades de la estación. Les encanta que les pidan que repitan sus leyes una y otra vez.
+
+ent-BorgChassisMedicalBugborgCybersun = ciborg médico Cybersun bicho
+    .desc = Un híbrido hombre-máquina que asiste en las actividades de la estación. Les encanta que les pidan que repitan sus leyes una y otra vez.
+
+ent-BorgChassisServiceSlenderbug = ciborg de servicio slenderbug
+    .desc = Un híbrido hombre-máquina que asiste en las actividades de la estación. Les encanta que les pidan que repitan sus leyes una y otra vez.
+
+ent-BorgChassisServiceBugtractor = ciborg de servicio bugtractor
+    .desc = Un híbrido hombre-máquina que asiste en las actividades de la estación. Les encanta que les pidan que repitan sus leyes una y otra vez.
+
+ent-BorgChassisServiceBugdj = ciborg de servicio bugdj
+    .desc = Un híbrido hombre-máquina que asiste en las actividades de la estación. Les encanta que les pidan que repitan sus leyes una y otra vez.

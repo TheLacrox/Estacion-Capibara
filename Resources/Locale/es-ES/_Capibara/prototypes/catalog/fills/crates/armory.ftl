@@ -1,7 +1,7 @@
 ent-CrateArmorySMG = caja de subfusiles
     .desc = Contiene dos subfusiles con cuatro cargadores. Requiere acceso a la armería para abrirla.
 
-ent-CrateArmoryShotgun = caja de escopetas
+ent-CrateArmoryShotgun = caja Enforcer
     .desc = Para cuando el enemigo absolutamente necesita ser reemplazado por plomo. Contiene dos escopetas de combate Enforcer y algunas cartuchos de escopeta estándar. Requiere acceso a la armería para abrirla.
 
 ent-CrateTrackingImplants = implantes de rastreo
