@@ -105,3 +105,7 @@ ent-SurgeryMendBrainTissue = Reparar tejido cerebral
 ent-SurgeryExtractForeignBody = Extraer cuerpo extraño
 
 ent-SurgeryRepairBrainDamage = Reparar daño cerebral
+
+ent-SurgeryRemoveTongue = Extraer Lengua
+
+ent-SurgeryInsertTongue = Insertar Lengua

@@ -49,7 +49,7 @@ ent-ClothingHeadEnvirohelmAncientVoid = casco de traje de entorno NTSRA
 ent-ClothingHeadEnvirohelmMedicalDoctor = casco de traje de entorno médico
     .desc = Un envirocasco diseñado para el personal médico Plasmaman, con dos rayas a lo largo para indicarlo.
 
-ent-ClothingHeadEnvirohelmGenitcs = casco de traje de entorno de genética
+ent-ClothingHeadEnvirohelmGeneitcs = casco de traje de entorno de genética
     .desc = Un envirocasco para Plasmamen diseñado para genetistas.
 
 ent-ClothingHeadEnvirohelmMime = casco de traje de entorno de mimo

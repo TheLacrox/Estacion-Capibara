@@ -58,9 +58,11 @@ surgery-popup-procedure-SurgeryRemovePump-step-SurgeryStepRemoveOrgan = ¡{$user
 surgery-popup-procedure-SurgeryRemoveLiver-step-SurgeryStepRemoveOrgan = ¡{$user} está extrayendo el hígado de {$part} de {$target}!
 surgery-popup-procedure-SurgeryRemoveLungs-step-SurgeryStepRemoveOrgan = ¡{$user} está extrayendo los pulmones de {$part} de {$target}!
 surgery-popup-procedure-SurgeryRemoveEyes-step-SurgeryStepRemoveOrgan = ¡{$user} está extrayendo los ojos de {$part} de {$target}!
+surgery-popup-procedure-SurgeryRemoveTongue-step-SurgeryStepRemoveOrgan = ¡{$user} está extrayendo la lengua de {$part} de {$target}!
 surgery-popup-procedure-SurgeryRemoveStomach-step-SurgeryStepRemoveOrgan = ¡{$user} está extrayendo el estómago de {$part} de {$target}!
 
 surgery-popup-procedure-SurgeryInsertBrain-step-SurgeryStepInsertOrgan = ¡{$user} está insertando un cerebro en {$part} de {$target}!
+surgery-popup-procedure-SurgeryInsertTongue-step-SurgeryStepInsertOrgan = ¡{$user} está insertando una lengua en {$part} de {$target}!
 surgery-popup-step-SurgeryStepInsertLungs = ¡{$user} está insertando pulmones en {$part} de {$target}!
 surgery-popup-step-SurgeryStepInsertLiver = ¡{$user} está insertando un hígado en {$part} de {$target}!
 surgery-popup-step-SurgeryStepInsertEyes = ¡{$user} está insertando ojos en {$part} de {$target}!

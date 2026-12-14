@@ -3,3 +3,5 @@ ent-OrganAnimalBrain = cerebro animal
 
 ent-OrganAnimalEyes = ojos animales
     .desc = ¡Te veo!
+
+ent-OrganAnimalTongue = lengua animal
