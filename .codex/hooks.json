@@ -1,0 +1,18 @@
+{
+    "hooks": {
+        "PreToolUse": [
+            {
+                "matcher": "^(Bash|PowerShell|mcp__t3[-_]code__(pull_request_.*|create_issue|comment_on_issue|set_issue_state))$",
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "python3 -I \"$(git rev-parse --show-toplevel)/.claude/hooks/block_upstream_writes.py\"",
+                        "commandWindows": "python -I -c \"import runpy, subprocess; root = subprocess.check_output(['git', 'rev-parse', '--show-toplevel'], encoding='utf-8').strip(); runpy.run_path(root + '/.claude/hooks/block_upstream_writes.py', run_name='__main__')\"",
+                        "timeout": 10,
+                        "statusMessage": "Checking for writes to Goob upstream"
+                    }
+                ]
+            }
+        ]
+    }
+}
