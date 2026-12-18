@@ -1,4 +1,4 @@
-# PreToolUse guard: never write to Goob-Station upstream (PRs, issues, comments, pushes).
+# Shared Claude Code / Codex PreToolUse guard: never write to Goob-Station upstream.
 # Our fork is TheLacrox/Estacion-Capibara. gh falls back to the fork parent when no repo is
 # given, which already opened a PR on Goob by mistake (Goob-Station/Goob-Station#7637).
 import json
@@ -27,7 +27,11 @@ GH_WRITE = re.compile(
 )
 GH_API_WRITE = re.compile(r"\bgh\s+api\b.*(\s(-x|--method)\s*(post|patch|put|delete)\b|\s(-f|-F|--field|--raw-field|--input)\s)")
 # `upstream` as its own argument (the remote), not inside a branch name or --set-upstream.
-GIT_PUSH_UPSTREAM = re.compile(r"\bgit\s+(?:-c\s+\S+\s+|-C\s+\S+\s+)*push\b[^|;&]*\supstream(?=\s|$|[;&|])", re.IGNORECASE)
+GIT_PUSH_UPSTREAM = re.compile(
+    r"""\bgit\s+(?:-c\s+(?:"[^"]*"|'[^']*'|\S+)\s+)*push\b[^|;&]*\s["']?"""
+    r"""(?:upstream|\S*github\.com[/:]goob-station/goob-station(?:\.git)?/?)["']?(?=\s|$|[;&|])""",
+    re.IGNORECASE,
+)
 
 
 def deny(reason):
@@ -43,7 +47,8 @@ def deny(reason):
 
 def main():
     data = json.load(sys.stdin)
-    tool = data.get("tool_name", "")
+    # Codex exposes the same T3 tools under mcp__t3_code__.
+    tool = data.get("tool_name", "").replace("mcp__t3_code__", "mcp__t3-code__", 1)
     tool_input = data.get("tool_input", {}) or {}
 
     if tool in ALWAYS_BLOCKED_TOOLS:
@@ -59,7 +64,7 @@ def main():
     if tool not in ("Bash", "PowerShell"):
         return
 
-    cmd = str(tool_input.get("command", ""))
+    cmd = re.sub(r"\b(gh|git)\.exe\b", r"\1", str(tool_input.get("command", "")), flags=re.IGNORECASE)
     low = cmd.lower()
 
     if GIT_PUSH_UPSTREAM.search(low):
