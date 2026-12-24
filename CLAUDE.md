@@ -134,7 +134,8 @@ Sometimes you need to hook into existing upstream systems. These edits create me
 | `Content.Server/VendingMachines/VendingMachineSystem.cs` | Raise `VendingMachineMapInitEvent` so pricing is added after map init | Low (small addition) |
 | `Content.IntegrationTests/Tests/GameRules/RuleMaxTimeRestartTest.cs` | Expect 3 rules: `StationObjectivesRule` is in every preset | Low (2 lines) |
 | `Content.IntegrationTests/Tests/_Shitmed/Body/BodySetupTest.cs` | Ignore `MobSpaceJesus` in `AllMobsCanDie` | Low (append to set) |
-| `Content.Server/Station/Components/StationJobsComponent.cs` | `[Access]` friend for `SingleAssistantSystem` (1 Passenger slot per round, any map) | Low (attribute edit) |
+| `Content.Server/Station/Components/StationJobsComponent.cs` | `[Access]` friend for `AssistantLimitSystem` (`capibara.max_passengers` Passenger slots per round, default 3, any map) | Low (attribute edit) |
+| `Content.IntegrationTests/Tests/GameRules/TraitorRuleTest.cs` | Lift the passenger cap so all test players spawn | Low (2 lines) |
 
 **Rules for upstream edits:**
 
