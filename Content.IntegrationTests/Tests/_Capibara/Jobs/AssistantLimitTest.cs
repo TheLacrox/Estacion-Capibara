@@ -15,13 +15,13 @@ using Robust.Shared.Prototypes;
 namespace Content.IntegrationTests.Tests._Capibara.Jobs;
 
 /// <summary>
-/// A map that offers unlimited assistants must still only hand out one Passenger slot per round.
+/// A map that offers unlimited assistants must still only hand out the capped Passenger slots per round.
 /// </summary>
 [TestFixture]
-[TestOf(typeof(SingleAssistantSystem))]
-public sealed class SingleAssistantTest
+[TestOf(typeof(AssistantLimitSystem))]
+public sealed class AssistantLimitTest
 {
-    private const string MapId = "CapibaraSingleAssistantMap";
+    private const string MapId = "CapibaraAssistantLimitMap";
 
     [TestPrototypes]
     private const string Prototypes = $@"
@@ -42,7 +42,7 @@ public sealed class SingleAssistantTest
 ";
 
     [Test]
-    public async Task OnlyOneAssistantPerRound()
+    public async Task AssistantsAreCappedPerRound()
     {
         await using var pair = await PoolManager.GetServerClient();
         var server = pair.Server;
@@ -60,24 +60,25 @@ public sealed class SingleAssistantTest
 
         await server.WaitAssertion(() =>
         {
-            var passenger = SingleAssistantSystem.Passenger;
+            var passenger = AssistantLimitSystem.Passenger;
 
-            // Map says unlimited, we say one, and it is no longer an overflow job.
+            // Map says unlimited, we say three, and it is no longer an overflow job.
             Assert.That(stationJobs.IsJobUnlimited(station, passenger), Is.False);
             Assert.That(stationJobs.TryGetJobSlot(station, passenger, out var slots));
-            Assert.That(slots, Is.EqualTo(1));
+            Assert.That(slots, Is.EqualTo(3));
             Assert.That(stationJobs.GetOverflowJobs(station), Does.Not.Contain(passenger));
             // Other unlimited jobs are untouched.
             Assert.That(stationJobs.IsJobUnlimited(station, "StationEngineer"));
 
-            // Roundstart: five players all want assistant, only one gets it.
+            // Roundstart: five players all want assistant, only three get it.
             var players = new Dictionary<NetUserId, HumanoidCharacterProfile>()
                 .AddJob(passenger, JobPriority.High, 5);
             var assigned = stationJobs.AssignJobs(players, [station]);
-            Assert.That(assigned.Values.Count(x => x.Item1 == passenger), Is.EqualTo(1));
+            Assert.That(assigned.Values.Count(x => x.Item1 == passenger), Is.EqualTo(3));
 
-            // Late join: the single slot is used once, a second assistant is refused.
-            Assert.That(stationJobs.TryAssignJob(station, passenger, new NetUserId(Guid.NewGuid())));
+            // Late join: the three slots are used up, a fourth assistant is refused.
+            for (var i = 0; i < 3; i++)
+                Assert.That(stationJobs.TryAssignJob(station, passenger, new NetUserId(Guid.NewGuid())));
             Assert.That(stationJobs.TryAssignJob(station, passenger, new NetUserId(Guid.NewGuid())), Is.False);
         });
 

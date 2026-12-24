@@ -1,0 +1,1 @@
+instrument-playback-rate-limit-admin-announcement = El jugador { $player } está iniciando y deteniendo instrumentos demasiado rápido y ha sido bloqueado. Esto causa lag a todos los que están cerca y lo más probable es que use un cliente modificado.

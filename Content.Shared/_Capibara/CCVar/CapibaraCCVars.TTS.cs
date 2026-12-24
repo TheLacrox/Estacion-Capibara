@@ -6,7 +6,7 @@ using Robust.Shared.Configuration;
 namespace Content.Shared._Capibara.CCVar;
 
 /// <summary>
-/// CVars for the TTS (Text-to-Speech) system.
+/// CVars for Capibara features.
 /// </summary>
 [CVarDefs]
 public sealed class CapibaraCCVars
@@ -52,4 +52,10 @@ public sealed class CapibaraCCVars
     /// </summary>
     public static readonly CVarDef<float> TTSAnnounceVolume =
         CVarDef.Create("tts.announce_volume", 0.5f, CVar.CLIENTONLY | CVar.ARCHIVE);
+
+    /// <summary>
+    /// Passenger slots per round on every station. Negative keeps whatever the map config says.
+    /// </summary>
+    public static readonly CVarDef<int> MaxPassengers =
+        CVarDef.Create("capibara.max_passengers", 3, CVar.SERVERONLY);
 }

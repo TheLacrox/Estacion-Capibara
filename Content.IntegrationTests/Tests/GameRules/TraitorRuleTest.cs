@@ -7,6 +7,7 @@ using Content.Server.GameTicking.Rules;
 using Content.Server.GameTicking.Rules.Components;
 using Content.Server.Mind;
 using Content.Server.Roles;
+using Content.Shared._Capibara.CCVar; // Capibara
 using Content.Shared.GameTicking;
 using Content.Shared.GameTicking.Components;
 using Content.Shared.Mind;
@@ -47,6 +48,9 @@ public sealed class TraitorRuleTest
         var roleSys = server.System<RoleSystem>();
         var factionSys = server.System<NpcFactionSystem>();
         var traitorRuleSys = server.System<TraitorRuleSystem>();
+
+        // Capibara - the test map only offers Passenger, so lift the cap to let everyone spawn
+        server.CfgMan.SetCVar(CapibaraCCVars.MaxPassengers, -1);
 
         // Look up the minimum player count and max total objective difficulty for the game rule
         var minPlayers = 1;
