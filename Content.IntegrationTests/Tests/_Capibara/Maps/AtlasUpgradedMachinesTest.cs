@@ -10,7 +10,6 @@ using Content.Shared.Maps;
 using Robust.Shared.EntitySerialization;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Map;
-using Robust.Shared.Prototypes;
 
 namespace Content.IntegrationTests.Tests._Capibara.Maps;
 
@@ -21,7 +20,8 @@ namespace Content.IntegrationTests.Tests._Capibara.Maps;
 [TestFixture]
 public sealed class AtlasUpgradedMachinesTest
 {
-    private static readonly ProtoId<GameMapPrototype> Map = "AtlasUpgraded";
+    // Not a ProtoId: the YAML linter validates those and only knows shared prototypes.
+    private const string Map = "AtlasUpgraded";
 
     private static readonly string[] Required =
     [
@@ -42,7 +42,7 @@ public sealed class AtlasUpgradedMachinesTest
         await server.WaitPost(() =>
         {
             var opts = DeserializationOptions.Default with { InitializeMaps = true };
-            server.System<GameTicker>().LoadGameMap(server.ProtoMan.Index(Map), out mapId, opts);
+            server.System<GameTicker>().LoadGameMap(server.ProtoMan.Index<GameMapPrototype>(Map), out mapId, opts);
         });
         // APCs ramp their output up slowly; the busiest ones need around 20 seconds to power everything.
         await server.WaitRunTicks(720);
