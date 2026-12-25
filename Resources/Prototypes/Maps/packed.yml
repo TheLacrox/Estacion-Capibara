@@ -4,7 +4,7 @@
   id: Packed
   mapName: 'Packed'
   mapPath: /Maps/_Goobstation/packed.yml # Goobstation
-  minPlayers: 7
+  minPlayers: 0 # Capibara - was 7, below that the server falls back to Saltern or Lambda
   maxPlayers: 35
   stations:
     Packed:

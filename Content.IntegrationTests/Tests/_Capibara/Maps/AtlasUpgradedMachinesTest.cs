@@ -15,8 +15,8 @@ using Robust.Shared.Prototypes;
 namespace Content.IntegrationTests.Tests._Capibara.Maps;
 
 /// <summary>
-/// AtlasUpgraded is our only map in rotation and Goob does not maintain it, so the machines its
-/// features depend on have to be placed by us. Checks that they are there and have power.
+/// Goob does not maintain AtlasUpgraded, so the machines its features depend on have to be placed
+/// by us. Checks that they are there and have power.
 /// </summary>
 [TestFixture]
 public sealed class AtlasUpgradedMachinesTest

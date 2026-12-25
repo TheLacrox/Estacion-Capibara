@@ -5,22 +5,22 @@
   maps:
   #- Cluster
   #- Atlas
-  - AtlasUpgraded
+  #- AtlasUpgraded
   #- Amber
   #- Bagel
   #- Box
   #- Core
-  # Capibara - pool intentionally AtlasUpgraded only; upstream re-enables left commented
+  # Capibara - pool intentionally Omega and Packed only: small maps that have all of Goob's machines
   #- Fland
   #- Gate
   #- Loop
   #- Marathon
   #- Meta
   #- Oasis
-  #- Omega
+  - Omega
   #- Origin
   #- Saltern
-  #- Packed
+  - Packed
   #- Reach
   #- Train
   #- FlandHighPop

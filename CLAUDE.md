@@ -130,6 +130,8 @@ Sometimes you need to hook into existing upstream systems. These edits create me
 | `Content.IntegrationTests/Tests/_Shitmed/Body/BodySetupTest.cs` | Ignore `MobSpaceJesus` in `AllMobsCanDie` | Low (append to set) |
 | `Content.Server/Station/Components/StationJobsComponent.cs` | `[Access]` friend for `AssistantLimitSystem` (`capibara.max_passengers` Passenger slots per round, default 3, any map) | Low (attribute edit) |
 | `Content.IntegrationTests/Tests/GameRules/TraitorRuleTest.cs` | Lift the passenger cap so all test players spawn | Low (2 lines) |
+| `Resources/Prototypes/Maps/{omega,packed}.yml` | `minPlayers: 0`, or a server with fewer than 7 players falls back to Saltern or Lambda | Low (1 line each) |
+| `Resources/Prototypes/Maps/Pools/default.yml` | Our rotation: Omega and Packed | Medium (edited when Goob changes maps) |
 
 **Rules for upstream edits:**
 
@@ -206,7 +208,7 @@ dotnet test Content.IntegrationTests/Content.IntegrationTests.csproj --filter "F
 
 ## Capibara Station Features
 
-Our own economy, botany genetics, station objectives and NanoGigs were removed on 2026-12-25 in favour of Goob's economy and botany (they live in git history before that sync). AtlasUpgraded is our map, so Goob never updates it: when an upstream sync adds machines, place them there too (`AtlasUpgradedMachinesTest` lists the required ones).
+Our own economy, botany genetics, station objectives and NanoGigs were removed on 2026-12-25 in favour of Goob's economy and botany (they live in git history before that sync). The rotation is Goob's `Omega` and `Packed` (`Resources/Prototypes/Maps/Pools/default.yml`). Goob keeps both updated with its new machines, unlike its `Atlas`. Our `AtlasUpgraded` is kept but out of rotation. Goob never updates it: when an upstream sync adds machines, place them there too (`AtlasUpgradedMachinesTest` lists the required ones).
 
 Current custom features:
 
