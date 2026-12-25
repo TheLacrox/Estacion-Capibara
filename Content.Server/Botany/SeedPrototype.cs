@@ -12,8 +12,6 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
 
 using Content.Server.EntityEffects;
-using Content.Server._Capibara.Botany; // Capibara
-using Content.Server._Capibara.Botany.Machines; // Capibara
 
 namespace Content.Server.Botany;
 

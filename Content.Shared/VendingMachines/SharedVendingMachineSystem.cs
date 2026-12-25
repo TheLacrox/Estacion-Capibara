@@ -1,6 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-using Content.Shared._Capibara.Economy;
 using Content.Shared.Emag.Components;
 using Robust.Shared.Prototypes;
 using System.Linq;
@@ -239,6 +238,9 @@ public abstract partial class SharedVendingMachineSystem : EntitySystem
             return;
         }
 
+        if (!GoobTryPurchase(uid, vendComponent, entry, user)) // Goob
+            return;
+
         // Start Ejecting, and prevent users from ordering while anim playing
         vendComponent.EjectEnd = Timing.CurTime + vendComponent.EjectDelay;
         vendComponent.NextItemToEject = entry.ID;
@@ -318,15 +320,6 @@ public abstract partial class SharedVendingMachineSystem : EntitySystem
     {
         if (IsAuthorized(uid, sender, component))
         {
-            // Capibara: raise cancellable purchase event for economy integration
-            var attemptEv = new AttemptVendingPurchaseEvent(uid, sender, type, itemId);
-            RaiseLocalEvent(uid, ref attemptEv);
-            if (attemptEv.Cancelled)
-            {
-                Deny((uid, component), sender);
-                return;
-            }
-
             TryEjectVendorItem(uid, type, itemId, component.CanShoot, sender, component);
         }
     }

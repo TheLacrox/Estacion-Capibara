@@ -47,3 +47,9 @@ reagent-effect-guidebook-disease-progress-change =
     } el progreso de las enfermedades de tipo {$type} en {NATURALFIXED($amount, 5)}
 
 reagent-effect-guidebook-disease-mutate = Muta enfermedades en {NATURALFIXED($amount, 4)}
+
+reagent-effect-guidebook-site-infection-change =
+    { $chance ->
+        [1] Modifica
+        *[other] modificar
+    } las infecciones de heridas y zonas operadas en {NATURALFIXED($amount, 2)}

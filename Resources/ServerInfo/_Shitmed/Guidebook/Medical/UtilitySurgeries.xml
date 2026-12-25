@@ -20,6 +20,17 @@ En ese momento puedes cerrar la incision con un Cauterizador.
 Esta cirugia funciona mejor cuanto mas danado este tu paciente, especialmente si aun esta vivo. Y te permite recuperar pacientes que de otro modo serian irrecuperables,
 como el torpe Asistente Tecnico que acaba de entrar a la camara de quemaduras.
 
+## Desbridar tejido infectado
+
+El desbridamiento corta el tejido infectado de una parte del cuerpo. Elimina una infeccion en cualquier fase, y es la unica forma de tratar una que se ha vuelto necrotica.
+
+<Box>
+<GuideEntityEmbed Entity="Scalpel" Caption="bisturi"/>
+<GuideEntityEmbed Entity="Cautery" Caption="cauterizador"/>
+</Box>
+
+ASEGURATE de usar equipo esteril al hacer esta. Las herramientas sucias devolveran la infeccion directamente a la extremidad. Consulta [textlink="Control de infecciones" link="InfectionControl"].
+
 ## Implante en Cavidad
 
 Esta cirugia te permite implantar cualquier objeto Diminuto o Pequeno en el torso de un paciente. Para comenzar necesitas abrir una incision y luego abrir su caja toracica.

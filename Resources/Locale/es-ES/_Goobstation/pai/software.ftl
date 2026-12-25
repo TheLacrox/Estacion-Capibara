@@ -1,0 +1,11 @@
+pai-manifest-name = Manifiesto de la Tripulación
+pai-manifest-desc = Te permite buscar a la tripulación por nombre y puesto.
+pai-manifest-unavailable = No hay ningún manifiesto de la tripulación al alcance.
+pai-news-name = Noticias de la Estación
+pai-news-desc = Te permite leerle a tu dueño las últimas noticias de la estación.
+pai-news-notification = Nuevo artículo: {$title}
+pai-host-scan-name = Escaneo de Salud del Portador
+pai-host-scan-desc = Te permite comprobar la salud de quien te lleve encima.
+pai-host-scan-no-host = Nadie lleva tu tarjeta.
+pai-light-name = Luz Integrada
+pai-light-desc = Te permite emitir un brillo suave.

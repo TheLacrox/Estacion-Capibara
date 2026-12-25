@@ -130,3 +130,6 @@ photocopier-nothing-to-copy = Ambos lienzos están en blanco.
 photocopier-needs-blank = Uno de los lienzos debe estar en blanco y sin firmar.
 
 photocopier-size-mismatch = El lienzo en blanco debe tener el mismo tamaño que el cuadro.
+
+paint-finished-picket-sign = pancarta "{$title}"
+paint-finished-sandwich-board = cartel de caballete "{$title}"

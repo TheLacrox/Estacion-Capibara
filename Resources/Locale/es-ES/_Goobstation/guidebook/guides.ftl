@@ -103,3 +103,5 @@ guide-entry-sop-janitor = Conserje
 guide-entry-sop-librarian = Bibliotecario
 guide-entry-sop-mime = Mimo
 guide-entry-sop-reporter = Reportero
+
+guide-entry-infectioncontrol = Control de infecciones

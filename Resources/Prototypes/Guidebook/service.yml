@@ -12,6 +12,7 @@
   - Chef
   - Janitorial
   - Painting # Goobstation
+  - Cooking # Goob
 
 - type: guideEntry
   id: Bartender
@@ -23,8 +24,6 @@
   id: Botany
   name: guide-entry-botany
   text: "/ServerInfo/Guidebook/Service/Botany.xml"
-  children:
-  - CapibaraBotanyGenetics
 
 - type: guideEntry
   id: Chef

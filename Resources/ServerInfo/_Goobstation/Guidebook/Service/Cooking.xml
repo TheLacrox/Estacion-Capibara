@@ -1,0 +1,62 @@
+<Document>
+# Cocina
+
+La mayoría de los platos se hacen en unos pocos pasos. Prepara los ingredientes, cocínalos y luego júntalos. Todas las recetas están en la sección de [textlink="recetas de comida" link="FoodRecipes"], junto con dónde y cómo se hacen.
+
+## Tablas de cortar
+<Box>
+<GuideEntityEmbed Entity="CuttingBoard"/>
+</Box>
+Coloca una [color=yellow]tabla de cortar[/color] cerca de tus ingredientes y haz alt-clic en ella, o usa [color=yellow]Preparar comida[/color], para elegir entre los platos que puedes hacer. Cuenta todo lo que esté a una casilla y media de la tabla, además de lo que tengas en las manos. Los utensilios como los cuchillos solo tienen que estar en tus manos, y los reactivos salen de recipientes abiertos cercanos, como un bote de sal o un cartón de leche.
+
+## Electrodomésticos
+<Box>
+<GuideEntityEmbed Entity="KitchenOven"/>
+<GuideEntityEmbed Entity="KitchenGriddle"/>
+<GuideEntityEmbed Entity="KitchenCharcoalGrill"/>
+<GuideEntityEmbed Entity="KitchenDeepFryer"/>
+</Box>
+- El [color=yellow]horno[/color] hornea la comida que pongas dentro. Enciéndelo y espera.
+- La [color=yellow]plancha[/color] dora la comida que pongas encima. Enciéndela.
+- La [color=yellow]parrilla de carbón[/color] no necesita energía, pero quema troncos o tablones de madera como combustible.
+- La [color=yellow]freidora[/color] necesita al menos 25u de aceite de cocina.
+
+Si dejas la comida hecha demasiado tiempo, se [color=red]quema[/color].
+
+<Box>
+<GuideEntityEmbed Entity="KitchenFoodProcessor"/>
+<GuideEntityEmbed Entity="KitchenDryingRack"/>
+<GuideEntityEmbed Entity="RollingPin"/>
+</Box>
+- El [color=yellow]procesador de alimentos[/color] procesa todo lo que tenga dentro al encenderlo.
+- El [color=yellow]secadero[/color] seca poco a poco la comida que le pongas.
+- El [color=yellow]rodillo[/color] se usa directamente sobre la masa.
+
+## Sopas
+<Box>
+<GuideEntityEmbed Entity="KitchenStove"/>
+<GuideEntityEmbed Entity="CookingSoupPot"/>
+</Box>
+Pon agua e ingredientes en una [color=yellow]olla de sopa[/color] y colócala en un [color=yellow]fogón[/color]. Cuando esté bastante caliente, los ingredientes se cuecen y se convierten en sopa. Viértela en cuencos para servirla.
+
+## Helado y café
+<Box>
+<GuideEntityEmbed Entity="KitchenIceCreamVat"/>
+<GuideEntityEmbed Entity="KitchenCoffeemaker"/>
+</Box>
+La [color=yellow]cuba de helado[/color] hace cucuruchos y bolas con leche, hielo, azúcar y sabores.
+
+La [color=yellow]cafetera[/color] prepara un cartucho en su jarra de café.
+
+## Calidad
+Los platos hechos con una receta tienen una calidad, que ves al examinarlos.
+La primera persona que coma un plato recibe un beneficio según su calidad. En la mayoría de los platos es una pequeña mejora de velocidad al moverte y al hacer acciones, ¡pero algunos tienen beneficios especiales!
+
+Algunos platos tienen un beneficio especial que solo se activa si les pones amor.
+¡Coge uno y dale un [color=yellow]beso de chef[/color] para hacerlo aún más especial!
+
+## Gérmenes
+La comida que pasa más de cinco segundos en el suelo coge gérmenes, y también la que alguien toca con las manos sucias.
+Comer comida con gérmenes puede ponerte muy enfermo, ¡así que ten cuidado! Lávate las manos antes de preparar comida y no comas nada del suelo.
+Además, emplatar la comida o guardarla en su envase ayuda a que no coja gérmenes.
+</Document>

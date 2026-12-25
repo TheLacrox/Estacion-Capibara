@@ -28,3 +28,7 @@ chat-emote-msg-tweak = empieza a temblar!
 chat-emote-msg-flex = flexiona sus músculos.
 chat-emote-msg-gulp = traga saliva.
 chat-emote-msg-surprised = parece sorprendido.
+
+emote-menu-category-face = Cara
+emote-menu-category-body = Cuerpo
+emote-menu-category-interactions = Interactuar con {$target}

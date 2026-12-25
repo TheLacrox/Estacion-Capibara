@@ -8,6 +8,6 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 Las comidas saladas son las favoritas de las especies carnívoras como los reptilianos y los felinidos, y además suelen ser bastante nutritivas.
 
-<GuideMicrowaveGroupEmbed Group="Savory"/>
+<GuideMealGroupEmbed Group="Savory"/>
 
 </Document>

@@ -57,7 +57,7 @@ The same split exists for Goobstation extensions (`Content.Goobstation.Shared`, 
 RobustToolbox's ECS framework:
 - **Components** — Data-only classes with `[RegisterComponent]`. Networked components use `[NetworkedComponent]` and `[AutoGenerateComponentState]` with `[AutoNetworkedField]` on fields.
 - **Systems** — Inherit `EntitySystem`, subscribe to events via `SubscribeLocalEvent<TComp, TEvent>()`, query entities with `EntityQueryEnumerator<T1, T2>()`.
-- **Partial classes** — Large systems split across files (e.g., `CapibaraBankSystem.cs` + `CapibaraBankSystem.ATM.cs` + `CapibaraBankSystem.SalaryConsole.cs`). `[Dependency]` fields must not duplicate across partials.
+- **Partial classes** — Large systems split across files (e.g., `MicrowaveSystem.cs` + `MicrowaveSystem.UI.cs` + `MicrowaveSystem.Goob.cs`). `[Dependency]` fields must not duplicate across partials.
 - Features are organized by domain directory, each with implementations across Shared/Server/Client.
 
 ### Prototype System
@@ -74,7 +74,7 @@ Client UI uses XAML (RobustToolbox's UI framework, similar to Avalonia):
 
 ### Localization
 
-Uses **Fluent** (`.ftl`) format. Entity names use `ent-{EntityId}` keys (e.g., `ent-CapibaraATM`). All new features must have both `en-US` and `es-ES` locale files.
+Uses **Fluent** (`.ftl`) format. Entity names use `ent-{EntityId}` keys (e.g., `ent-Atm`). All new features must have both `en-US` and `es-ES` locale files.
 
 ### Guidebook System
 
@@ -106,10 +106,6 @@ Sometimes you need to hook into existing upstream systems. These edits create me
 
 | File | Why | Conflict risk |
 |---|---|---|
-| `Content.Server/Botany/Systems/PlantHolderSystem.cs` | Raise `PlantHarvestedEvent` for station objectives tracking | Low (small addition) |
-| `Resources/Prototypes/game_presets.yml` | Add `StationObjectivesRule` to game presets | Medium (frequently edited) |
-| `Resources/Prototypes/Guidebook/station.yml` | Add `CapibaraEconomy` to guidebook tree | Low (append to list) |
-| `Resources/Locale/{en-US,es-ES}/guidebook/guides.ftl` | Add economy guidebook entry names | Low (append to end) |
 | `Content.Server/Content.Server.csproj` | Add `StackExchange.Redis` NuGet package for TTS | Low |
 | `Directory.Packages.props` | Add `StackExchange.Redis` version for central package management | Low (append) |
 | `Content.Server/IoC/ServerContentIoC.cs` | Register `ITTSClient` / `TTSClient` for TTS | Low (append) |
@@ -131,15 +127,13 @@ Sometimes you need to hook into existing upstream systems. These edits create me
 | `Resources/Prototypes/Guidebook/science.yml` | Added Genetics to Science guidebook children | Low (append to list) |
 | `Resources/Prototypes/Entities/Mobs/Species/base.yml` | Add `MutatableComponent` to `BaseMobSpeciesOrganic` for genetics system | Low (append component) |
 | `Content.Shared.Database/LogType.cs` | `SiliconLaws = 10006` kept for existing admin-log rows, so Goob's `Paint` is `10007` | Low (enum value) |
-| `Content.Server/VendingMachines/VendingMachineSystem.cs` | Raise `VendingMachineMapInitEvent` so pricing is added after map init | Low (small addition) |
-| `Content.IntegrationTests/Tests/GameRules/RuleMaxTimeRestartTest.cs` | Expect 3 rules: `StationObjectivesRule` is in every preset | Low (2 lines) |
 | `Content.IntegrationTests/Tests/_Shitmed/Body/BodySetupTest.cs` | Ignore `MobSpaceJesus` in `AllMobsCanDie` | Low (append to set) |
 | `Content.Server/Station/Components/StationJobsComponent.cs` | `[Access]` friend for `AssistantLimitSystem` (`capibara.max_passengers` Passenger slots per round, default 3, any map) | Low (attribute edit) |
 | `Content.IntegrationTests/Tests/GameRules/TraitorRuleTest.cs` | Lift the passenger cap so all test players spawn | Low (2 lines) |
 
 **Rules for upstream edits:**
 
-1. **Prefer events over direct modification.** Define a new event in `Content.Shared/_Capibara/` and raise it from the upstream file with a 2-3 line addition. Handle all logic in `_Capibara/` systems. (Example: `PlantHarvestedEvent` in botany.)
+1. **Prefer events over direct modification.** Define a new event in `Content.Shared/_Capibara/` and raise it from the upstream file with a 2-3 line addition. Handle all logic in `_Capibara/` systems.
 2. **Append, don't insert.** When adding to YAML lists or locale files, add at the end to minimize diff conflicts.
 3. **Never restructure upstream code.** If upstream refactors a file you edited, your change should be easy to re-apply.
 4. **Comment your additions.** Use `# Capibara` or a clear marker so edits are easy to find during merge.
@@ -191,7 +185,7 @@ Manual testing means launching the client, connecting, and clicking through ever
 
 Extend `InteractionTest` (`Content.IntegrationTests/Tests/Interaction/InteractionTest`). It spawns a server+client pair and a player mob, and gives player-action helpers: `SpawnTarget(proto)`, `Activate()`, `Interact()`, `InteractUsing(id, qty)`, `SendBui(key, msg)`, `IsUiOpen(key)`, `ClickControl<TWindow>("Name")`, `AssertEntityLookup(...)`, `TryComp<T>(out c)`, `RunTicks(n)`.
 
-**Reference implementation:** `Content.IntegrationTests/Tests/_Capibara/Economy/CapibaraAtmInteractionTest.cs` — copy its structure.
+**Reference implementation:** `Content.IntegrationTests/Tests/_Capibara/Economy/AtmInteractionTest.cs` — copy its structure.
 
 A good feature test covers, at minimum:
 1. **Happy path** — perform the interaction, assert the resulting game state (balance changed, item spawned, UI opened, etc.).
@@ -212,10 +206,10 @@ dotnet test Content.IntegrationTests/Content.IntegrationTests.csproj --filter "F
 
 ## Capibara Station Features
 
+Our own economy, botany genetics, station objectives and NanoGigs were removed on 2026-12-25 in favour of Goob's economy and botany (they live in git history before that sync). AtlasUpgraded is our map, so Goob never updates it: when an upstream sync adds machines, place them there too (`AtlasUpgradedMachinesTest` lists the required ones).
+
 Current custom features:
 
-- **Economy** — Bank accounts on ID cards, ATM machines, salary payroll system, vending machine pricing, salary management console (HOP/Captain)
-- **Station Objectives** — Cooperative crew objectives with a 30-minute deadline that freezes salaries if unmet
 - **TTS (Text-to-Speech)** — Converts in-game speech to audio via external TTS service over Redis. Server hooks `EntitySpokeEvent`, streams OGG audio chunks to PVS clients. Requires Redis + TTS worker (see `docker-compose.yml`). CVars: `tts.enabled`, `tts.connection_string`
 
 ### Other Fork Content

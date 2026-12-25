@@ -11,6 +11,15 @@ Si un raton de la plaga te muerde, hay una probabilidad significativa de que te 
 
 Las infecciones tambien pueden afectar a los monos y a otros ratones, pero las enfermedades no tienen ningun efecto en los ratones, por lo que actuan como vectores de propagacion. Sin embargo, los ratones no infectados por la plaga tienen menos probabilidades de infectar al morder.
 
+## Sangre y contacto
+Las enfermedades viajan en la sangre. La sangre de una persona enferma lleva su enfermedad a charcos, salpicaduras, manchas, jeringas y bolsas de sangre. La sangre seca sigue siendo infecciosa aunque el paciente original ya se haya curado.
+
+Algunos sintomas dejan la enfermedad en las manos y la ropa de la persona enferma. Las lesiones cutaneas y los abscesos lo hacen en gran medida; la tos y los estornudos, un poco. Tocar cosas contaminadas con las manos desnudas puede infectarte, y llevar ropa contaminada tambien.
+
+La cirugia tambien propaga enfermedades. Una herramienta o un par de guantes usados en un paciente enfermo llevan su enfermedad al siguiente. Consulta [textlink="Control de infecciones" link="InfectionControl"].
+
+Las infecciones de heridas sin tratar pueden convertirse en sepsis, que es una enfermedad bacteriana, asi que se puede tratar con espaceacilin.
+
 ## Ciclo de vida de la enfermedad
 Una vez infectado, la enfermedad gana progreso de infeccion mientras esta dentro de ti. La unica forma de saber que estas infectado en este punto es usar un analizador de salud o un hisopo. Ademas, obtienes inmunidad permanente al genotipo de esa enfermedad, como si hubieras tomado una vacuna, por lo que una enfermedad no puede infectarte dos veces.
 
@@ -30,6 +39,8 @@ La primera y mas importante, por supuesto, es simplemente no infectarse:
 - Si ves a alguien tosiendo, mantente alejado.
 - Usa mascarillas esteriles y otro equipo de proteccion. Usa un biotraje para una proteccion completa. Se pueden pedir en cargo.
 - Usa un MedHUD para ver quien esta infectado.
+- Usa guantes al manejar cualquier cosa ensangrentada y lavate las manos en un lavabo despues.
+- Lava o desinfecta la ropa y las herramientas contaminadas, o usa un autoclave para limpiar las herramientas por completo.
 - Vacunas. Si el virologo ha conseguido una enfermedad, puede que tenga una vacuna que te hara permanentemente inmune.
 
 Si eso no funciono, tendras que curar la enfermedad, y ni siquiera las vacunas funcionaran. Esto se puede hacer de varias formas:
@@ -59,7 +70,7 @@ Tienes muchas herramientas que puedes usar para ese proposito.
 ## Tu kit de herramientas
 - Tu ViroHUD. Es significativamente mas avanzado que el MedHUD para detectar quien esta infectado y puede indicar la gravedad aproximada.
 - Quimicos relacionados con enfermedades. Pide a quimica que fabrique algunos.
-- Tu biotraje, que te protegera de la infeccion. Los ratones de la plaga no pueden infectarte a traves de el.
+- Tu biotraje, que te protegera de la infeccion. Ni los ratones de la plaga ni los objetos contaminados pueden infectarte a traves de el.
 - Hisopos, que te permiten tomar muestras de la enfermedad de personas infectadas.
 - Un analizador de salud, que puede ver con que estan infectadas las personas.
 - Y por supuesto, tu maquinaria de virologia.
@@ -76,6 +87,8 @@ Tienes muchas herramientas que puedes usar para ese proposito.
 El analizador de enfermedades y la vacunadora son necesarios para poder manejar correctamente las enfermedades. Para usar ambas maquinas, necesitaras un hisopo con la enfermedad. Para obtenerlo, toma un hisopo esteril y usalo en alguien que este infectado.
 
 <GuideEntityEmbed Entity="DiseaseSwab" Caption="swab"/>
+
+Los hisopos tambien funcionan con objetos. Pasa un hisopo por un bisturi usado, un abrigo manchado o cualquier otra cosa contaminada para recoger la enfermedad que tenga.
 
 El analizador de enfermedades es una maquina que puede indicar las especificidades de una enfermedad. Es importante para el triaje y para decidir que hacer con la enfermedad.
 

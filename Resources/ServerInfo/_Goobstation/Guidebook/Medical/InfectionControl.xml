@@ -1,0 +1,67 @@
+<Document>
+# Control de infecciones
+Cada paso de una cirugía puede meter gérmenes en la parte en la que trabajas. Vienen de tus manos o guantes, de la herramienta, de la piel del paciente, de la suciedad del suelo cercano y de tu aliento si no llevas mascarilla.
+
+## Esterilizado y usado
+Las herramientas quirúrgicas, los guantes de látex, los guantes de nitrilo y las mascarillas estériles empiezan esterilizados. Cualquier cosa que no esté esterilizada se lo quita en cuanto los toca, así que coger un bisturí esterilizado con las manos desnudas lo estropea. Puedes examinar un objeto para ver si sigue esterilizado.
+
+Una vez que una herramienta o un guante se ha usado en un paciente, lleva los gérmenes de ese paciente y cualquier enfermedad que tenga. Si lo usas en el siguiente paciente, le pasas ambas cosas.
+
+## Guantes y mascarillas desechables
+Los guantes de látex y las mascarillas estériles son de un solo uso. Cuando dejan de estar esterilizados quedan marcados como usados, y lavarlos no lo arregla. Tíralos y coge unos nuevos.
+
+<Box>
+<GuideEntityEmbed Entity="BoxLatexGloves" Caption="caja de guantes"/>
+<GuideEntityEmbed Entity="BoxSterileMask" Caption="caja de mascarillas"/>
+<GuideEntityEmbed Entity="ClothingHandsGlovesNitrile" Caption="guantes de nitrilo"/>
+</Box>
+
+Los guantes de nitrilo son reutilizables, pero también se llevan gérmenes y enfermedades al usarlos o al tocar cosas sin esterilizar. Puedes lavarlos o meterlos en el autoclave para volver a esterilizarlos.
+
+## El autoclave
+Mete las herramientas sucias, cierra la puerta e inicia un ciclo desde el menú del clic derecho. Treinta segundos después todo sale limpio y esterilizado, incluido el contenido de una bolsa o caja de herramientas que hayas metido entera.
+
+<GuideEntityEmbed Entity="Autoclave" Caption="autoclave"/>
+
+La placa se imprime en el tecnofabricador médico.
+
+## Antes de cortar
+- Lávate las manos en un lavabo y ponte los guantes antes de tocar tus herramientas.
+- Ponte una mascarilla estéril nueva.
+- Sujeta al paciente a una mesa de operaciones.
+- Echa o rocía esterilizina sobre el paciente. Es el paso más importante de la lista y el que más ayuda, sobre todo si el paciente está cubierto de sangre o está sangrando.
+- Haz que limpien la sangre y los charcos alrededor de la mesa.
+
+<Box>
+<GuideEntityEmbed Entity="Sink" Caption="lavabo"/>
+<GuideEntityEmbed Entity="OperatingTable" Caption="mesa de operaciones"/>
+<GuideEntityEmbed Entity="MegaSprayBottleSterilizine" Caption="espray de esterilizina"/>
+</Box>
+
+<GuideReagentEmbed Reagent="Sterilizine"/>
+
+La esterilizina también desinfecta y esteriliza. Coloca las herramientas en una mesa y rocíalas para volver a esterilizarlas. El etanol, la lejía y el limpiador espacial también desinfectan, aunque menos que la esterilizina, y no esterilizan nada.
+
+Las bolsas de lona quirúrgicas y la caja de suministros quirúrgicos incluyen un espray grande de esterilizina.
+
+Las infecciones no solo vienen de la cirugía. Una herida que sangra o una herida grave sin cerrar coge gérmenes de la ropa o la piel sucias que tenga encima.
+Intenta detener las hemorragias pronto y quítale la ropa sucia a la gente cuanto antes.
+
+Una infección pasa por varias fases:
+- Colonizada: sin síntomas. El cuerpo la eliminará por su cuenta.
+- Localizada: la parte duele y está caliente.
+- En expansión: el dolor empeora y la infección pasa a las partes vecinas.
+- Séptica: la infección llega a la sangre. El paciente contrae sepsis, tiene fiebre y sufre daño por toxinas.
+- Necrótica: el tejido se está muriendo. La medicina no puede arreglarlo, y hay que cortar el tejido muerto.
+
+Pasada la fase localizada, una infección crece más rápido cuanto más tiempo se deja, así que trátala pronto.
+
+El analizador de salud muestra las partes del cuerpo infectadas en las condiciones del paciente.
+
+## Tratamiento
+- La espaceacilina combate la infección en todas las partes del cuerpo a la vez y trata la sepsis. Las infecciones tempranas se eliminan con una dosis pequeña.
+- La esterilizina sobre el paciente frena una infección durante un tiempo y ayuda a evitar infecciones nuevas.
+- La cirugía de desbridamiento elimina por completo la infección de una parte, y es lo único que cura la necrosis. Consulta [textlink="Cirugías de Utilidad" link="UtilitySurgeries"].
+
+<GuideReagentEmbed Reagent="Spaceacilin"/>
+</Document>

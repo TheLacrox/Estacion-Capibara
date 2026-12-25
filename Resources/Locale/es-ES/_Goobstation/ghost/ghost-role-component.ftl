@@ -209,3 +209,9 @@ contractor-role-greeting = Eres un [color=#611b2b]Contratista Sindical[/color], 
 
 ghost-role-information-annoying-duckbot-name = Pato Molesto
 ghost-role-information-annoying-duckbot-description = Eres un pato de verdad. Eres feliz. Haz cuac a todo el mundo. Molesta a todos.
+
+ghost-role-information-santa-rules = Eres [bold]{role-subtype-santa-christmas-alignment-colored}[/bold]. En general no deberías buscar hacer daño a la estación ni a su espíritu.
+                                             No deberías usar ninguna de tus habilidades de forma egoísta.
+                                             No recuerdas nada de tu vida anterior ni nada de lo que aprendiste como fantasma.
+                                             Puedes recordar conocimientos generales sobre el juego, como cocinar, usar objetos, etc.
+                                             Tienes totalmente [color=red]PROHIBIDO[/color] recordar, por ejemplo, el nombre, la apariencia, etc. de tu personaje anterior.

@@ -17,3 +17,9 @@ guidebook-error-message = Mensaje de Error
 
 guidebook-monkey-unspin = Dejar de Girar Mono
 guidebook-monkey-disco = Mono Disco
+
+guidebook-toc-header = Índice
+guidebook-history-back = ◀
+guidebook-history-back-tooltip = Atrás
+guidebook-history-forward = ▶
+guidebook-history-forward-tooltip = Adelante

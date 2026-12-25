@@ -16,11 +16,11 @@ Si no esta sedado, sufrira mucho dolor, lo que disminuye su animo y empeorara la
 <GuideEntityEmbed Entity="ClothingMaskBreathMedical" Caption="cualquier herramienta de respiracion"/>
 </Box>
 
-Tambien debes usar equipo protector como mascarilla y guantes para evitar danar al paciente por contaminacion.
+Las manos, herramientas y salas sucias provocan infecciones a tus pacientes. Usa mascarilla y guantes nuevos, usa herramientas esteriles y lee [textlink="Control de infecciones" link="InfectionControl"] antes de tu primera operacion.
 
 <Box>
-<GuideEntityEmbed Entity="ClothingMaskSterile" Caption="cualquier mascarilla"/>
-<GuideEntityEmbed Entity="ClothingHandsGlovesNitrile" Caption="cualquier guante"/>
+<GuideEntityEmbed Entity="ClothingMaskSterile" Caption="mascarilla esteril"/>
+<GuideEntityEmbed Entity="ClothingHandsGlovesLatex" Caption="guantes de latex"/>
 </Box>
 
 ## Primeros Pasos
