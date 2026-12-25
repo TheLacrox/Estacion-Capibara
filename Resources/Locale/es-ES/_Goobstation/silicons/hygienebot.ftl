@@ -1,0 +1,13 @@
+hygienebot-found-unhygienic = Cliente antihigiénico encontrado. Quédate quieto para que pueda limpiarte.
+hygienebot-threat-airlock = O dejas de correr o te saco a rastras por una puta esclusa.
+hygienebot-threat-foul-smell = Vuelve aquí, cabrón apestoso.
+hygienebot-threat-troglodyte = Solo quiero limpiarte, joder, troglodita.
+hygienebot-threat-green-cloud = Si no vuelves te voy a poner una nube verde alrededor, cabrón.
+hygienebot-threat-arsehole = ¡Déjame limpiarte de una puta vez, gilipollas!
+hygienebot-threat-arteries = ¡DEJA DE CORRER O TE CORTO LAS ARTERIAS!
+hygienebot-threat-stop-running = DEJA. DE. CORRER.
+hygienebot-done-finally = Por fin, joder.
+hygienebot-done-thank-god = Gracias a Dios, por fin has parado.
+hygienebot-done-degenerate = Ya era hora, joder, degenerado.
+petting-success-hygienebot = Acaricias a {THE($target)} en su goteante carcasa de metal.
+petting-failure-hygienebot = Intentas acariciar a {THE($target)}, ¡pero está demasiado ocupado juzgando tu higiene!

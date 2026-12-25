@@ -105,3 +105,6 @@ reagent-desc-spaceacilin = Medicamento antibacteriano comúnmente usado y efecti
 
 reagent-name-devirate = devirate
 reagent-desc-devirate = Medicamento antiviral. Ligeramente tóxico.
+
+reagent-name-sterilizine = esterilizina
+reagent-desc-sterilizine = Un desinfectante tópico. Échalo sobre herramientas, guantes o un paciente antes de la cirugía. No te lo bebas.

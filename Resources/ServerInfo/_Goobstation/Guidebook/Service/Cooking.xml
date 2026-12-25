@@ -1,62 +1,62 @@
 <Document>
-# Cooking
+# Cocina
 
-Most dishes are made in a few steps. Prepare the ingredients, cook them, then put them together. Every recipe is listed in the [textlink="food recipes" link="FoodRecipes"] section, along with where and how it's made.
+La mayoría de los platos se hacen en unos pocos pasos. Prepara los ingredientes, cocínalos y luego júntalos. Todas las recetas están en la sección de [textlink="recetas de comida" link="FoodRecipes"], junto con dónde y cómo se hacen.
 
-## Cutting Boards
+## Tablas de cortar
 <Box>
 <GuideEntityEmbed Entity="CuttingBoard"/>
 </Box>
-Set a [color=yellow]cutting board[/color] down near your ingredients, then alt-click it, or use [color=yellow]Prepare food[/color], to pick from the dishes you can make. Anything within about a tile and a half of the board counts, along with whatever you're holding. Tools like knives only need to be in your hands, and reagents come from open containers nearby, like a bottle of salt or a carton of milk.
+Coloca una [color=yellow]tabla de cortar[/color] cerca de tus ingredientes y haz alt-clic en ella, o usa [color=yellow]Preparar comida[/color], para elegir entre los platos que puedes hacer. Cuenta todo lo que esté a una casilla y media de la tabla, además de lo que tengas en las manos. Los utensilios como los cuchillos solo tienen que estar en tus manos, y los reactivos salen de recipientes abiertos cercanos, como un bote de sal o un cartón de leche.
 
-## Appliances
+## Electrodomésticos
 <Box>
 <GuideEntityEmbed Entity="KitchenOven"/>
 <GuideEntityEmbed Entity="KitchenGriddle"/>
 <GuideEntityEmbed Entity="KitchenCharcoalGrill"/>
 <GuideEntityEmbed Entity="KitchenDeepFryer"/>
 </Box>
-- The [color=yellow]oven[/color] bakes food placed inside it. Switch it on and wait.
-- The [color=yellow]griddle[/color] sears food placed on top. Switch it on.
-- The [color=yellow]charcoal grill[/color] needs no power, but it burns logs or wooden planks as fuel.
-- The [color=yellow]deep fryer[/color] needs at least 25u of cooking oil.
+- El [color=yellow]horno[/color] hornea la comida que pongas dentro. Enciéndelo y espera.
+- La [color=yellow]plancha[/color] dora la comida que pongas encima. Enciéndela.
+- La [color=yellow]parrilla de carbón[/color] no necesita energía, pero quema troncos o tablones de madera como combustible.
+- La [color=yellow]freidora[/color] necesita al menos 25u de aceite de cocina.
 
-Leave cooked food in too long and it [color=red]burns[/color].
+Si dejas la comida hecha demasiado tiempo, se [color=red]quema[/color].
 
 <Box>
 <GuideEntityEmbed Entity="KitchenFoodProcessor"/>
 <GuideEntityEmbed Entity="KitchenDryingRack"/>
 <GuideEntityEmbed Entity="RollingPin"/>
 </Box>
-- The [color=yellow]food processor[/color] processes everything inside when switched on.
-- The [color=yellow]drying rack[/color] slowly dries food laid on it.
-- The [color=yellow]rolling pin[/color] is used directly on dough and batter.
+- El [color=yellow]procesador de alimentos[/color] procesa todo lo que tenga dentro al encenderlo.
+- El [color=yellow]secadero[/color] seca poco a poco la comida que le pongas.
+- El [color=yellow]rodillo[/color] se usa directamente sobre la masa.
 
-## Soups
+## Sopas
 <Box>
 <GuideEntityEmbed Entity="KitchenStove"/>
 <GuideEntityEmbed Entity="CookingSoupPot"/>
 </Box>
-Put water and ingredients into a [color=yellow]soup pot[/color] and set it on a [color=yellow]stove[/color]. Once it's hot enough, the ingredients cook down into soup. Pour it into bowls to serve.
+Pon agua e ingredientes en una [color=yellow]olla de sopa[/color] y colócala en un [color=yellow]fogón[/color]. Cuando esté bastante caliente, los ingredientes se cuecen y se convierten en sopa. Viértela en cuencos para servirla.
 
-## Ice Cream and Coffee
+## Helado y café
 <Box>
 <GuideEntityEmbed Entity="KitchenIceCreamVat"/>
 <GuideEntityEmbed Entity="KitchenCoffeemaker"/>
 </Box>
-The [color=yellow]ice cream vat[/color] makes cones and scoops from milk, ice, sugar and flavourings.
+La [color=yellow]cuba de helado[/color] hace cucuruchos y bolas con leche, hielo, azúcar y sabores.
 
-The [color=yellow]coffeemaker[/color] brews a cartridge into its coffee pot.
+La [color=yellow]cafetera[/color] prepara un cartucho en su jarra de café.
 
-## Quality
-Dishes made from a recipe have a quality, shown when you examine them.
-The first person to eat a dish will recieve a buff based on it's quality, for most dishes this is a small bonus to movement and doafter speed, but a couple of dishes have special buffs!
+## Calidad
+Los platos hechos con una receta tienen una calidad, que ves al examinarlos.
+La primera persona que coma un plato recibe un beneficio según su calidad. En la mayoría de los platos es una pequeña mejora de velocidad al moverte y al hacer acciones, ¡pero algunos tienen beneficios especiales!
 
-Some dishes have a special buff that can only be activated by putting your love into it.
-Hold one and give it a [color=yellow]chef's kiss[/color] to make it extra special!
+Algunos platos tienen un beneficio especial que solo se activa si les pones amor.
+¡Coge uno y dale un [color=yellow]beso de chef[/color] para hacerlo aún más especial!
 
-## Germs
-Food dropped on the floor for more than five seconds picks up germs, as well as people grabbing them with dirty hands.
-Eating food with germs can make you exteremly sick, so be careful! Make sure to wash your hands before preparing food, and don't eat anything off the floor!
-Additionally, plating food, keeping them in packaging, etc will help prevent germs from getting on them.
+## Gérmenes
+La comida que pasa más de cinco segundos en el suelo coge gérmenes, y también la que alguien toca con las manos sucias.
+Comer comida con gérmenes puede ponerte muy enfermo, ¡así que ten cuidado! Lávate las manos antes de preparar comida y no comas nada del suelo.
+Además, emplatar la comida o guardarla en su envase ayuda a que no coja gérmenes.
 </Document>

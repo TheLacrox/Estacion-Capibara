@@ -28,3 +28,5 @@ stack-canvas-tile = {$amount ->
     [1] baldosa de lienzo
     *[other] baldosas de lienzo
 }
+
+stack-counterfeit-credit = speso

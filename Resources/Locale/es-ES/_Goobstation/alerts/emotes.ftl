@@ -1,0 +1,14 @@
+alerts-surrendering-name = Rindiéndote
+alerts-surrendering-desc = Tienes las manos en alto.
+alerts-duo-emote-offering-name = Ofreciendo
+alerts-duo-emote-offering-desc = Esperas a que alguien responda.
+alerts-duo-emote-offer-desc = Alguien está esperando tu respuesta.
+alerts-duo-emote-high-five-name = Te ofrecen chocar los cinco
+alerts-duo-emote-handshake-name = Te ofrecen un apretón de manos
+alerts-duo-emote-fist-bump-name = Te ofrecen chocar el puño
+alerts-duo-emote-hug-name = Te ofrecen un abrazo
+alerts-duo-emote-piggyback-name = Te ofrecen llevarte a caballito
+alerts-duo-emote-rps-name = Piedra, papel o tijera
+alerts-duo-emote-rps-desc = Te han desafiado.
+alerts-duo-emote-offer-item-name = Te ofrecen un objeto
+alerts-duo-emote-offer-item-desc = Alguien te está tendiendo algo.

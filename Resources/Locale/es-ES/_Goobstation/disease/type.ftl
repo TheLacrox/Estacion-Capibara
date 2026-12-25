@@ -7,3 +7,6 @@ disease-type-debug = Desconocida
 disease-spread-aerial = Aérea
 disease-spread-blood = Sangre
 disease-spread-debug = Depuración
+
+disease-spread-contact = Contacto
+disease-spread-ingestion = Ingestión

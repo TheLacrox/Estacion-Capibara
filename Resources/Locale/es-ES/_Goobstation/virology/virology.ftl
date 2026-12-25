@@ -15,3 +15,5 @@ disease-analyzer-report-effects-header = Efectos detectados:
 disease-analyzer-report-effect-line = - {$effect} (Gravedad {NATURALFIXED($severity, 2)}): {$description}
 
 disease-analyzer-unknown-effect = Desconocido
+
+disease-swab-nothing = No tiene nada que merezca la pena cultivar.

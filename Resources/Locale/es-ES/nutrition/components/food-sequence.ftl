@@ -178,3 +178,7 @@ food-sequence-taco-gen = taco con {$content}
 # SKEWER
 
 food-sequence-skewer-gen = pincho de {$content}
+
+food-sequence-content-meatball = albóndiga
+food-sequence-content-patty = medallón de carne
+food-sequence-content-bacon = beicon
