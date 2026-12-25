@@ -1,7 +1,8 @@
 # syntax=docker/dockerfile:1
 
 # ---------- Build ----------
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+# Pinned to CI's SDK: global.json rejects older ones, and a floating tag can be stale in the host's cache.
+FROM mcr.microsoft.com/dotnet/sdk:10.0.403 AS build
 
 # git: submodule fetch. python3: SS14 build-info tooling. unzip: unpack the package.
 RUN apt-get update \
