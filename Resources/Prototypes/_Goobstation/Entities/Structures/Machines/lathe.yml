@@ -271,7 +271,6 @@
     - ChemistryStatic
     - TapeRecorderStatic
     - CondimentStatic
-    - CapibaraBotanyStatic # Capibara - basic botany tools
     dynamicPacks:
     - Janitor
     - Instruments
@@ -290,9 +289,6 @@
     - BartendingPack # goob
     # Einstein Engines Packs
     - Translators
-    # Capibara - research-locked botany machines
-    - CapibaraBotanyAdvanced
-    - CapibaraBotanyGeneSplicing
   - type: EmagLatheRecipes
     emagStaticPacks:
     - ServiceBoardsEvilStatic # Donk Co microwave circiutboard

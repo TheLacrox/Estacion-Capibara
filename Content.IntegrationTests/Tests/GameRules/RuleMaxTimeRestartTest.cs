@@ -45,9 +45,8 @@ namespace Content.IntegrationTests.Tests.GameRules
             });
 
             // MisandryBox/JobObjectiveRule - either this or fucking every preset.yml.
-            // Capibara - +1 for StationObjectivesRule in game presets.
-            Assert.That(server.EntMan.Count<GameRuleComponent>(), Is.EqualTo(3));
-            Assert.That(server.EntMan.Count<ActiveGameRuleComponent>(), Is.EqualTo(3));
+            Assert.That(server.EntMan.Count<GameRuleComponent>(), Is.EqualTo(2));
+            Assert.That(server.EntMan.Count<ActiveGameRuleComponent>(), Is.EqualTo(2));
 
             await server.WaitAssertion(() =>
             {

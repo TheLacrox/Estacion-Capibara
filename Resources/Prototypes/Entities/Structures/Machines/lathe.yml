@@ -324,8 +324,6 @@
     - MedicalBoardsStaticGoob
     - SecurityBoardsStaticGoob
     - ServiceBoardsStaticGoob
-    # Capibara Packs
-    - CapibaraBoardsStatic
     dynamicPacks:
     - EngineeringBoards
     - CargoBoards

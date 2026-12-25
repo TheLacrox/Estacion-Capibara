@@ -14,7 +14,6 @@ using Content.Shared.VendingMachines;
 using Content.Shared.Wall;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
-using Content.Server._Capibara.Economy;
 
 namespace Content.Server.VendingMachines
 {
@@ -66,9 +65,6 @@ namespace Content.Server.VendingMachines
             {
                 TryUpdateVisualState((uid, component));
             }
-
-            var capibaraEv = new VendingMachineMapInitEvent(); // Capibara - economy
-            RaiseLocalEvent(uid, ref capibaraEv);
         }
 
         private void OnPowerChanged(EntityUid uid, VendingMachineComponent component, ref PowerChangedEvent args)

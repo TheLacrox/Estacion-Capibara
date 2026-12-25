@@ -24,8 +24,6 @@
   id: Botany
   name: guide-entry-botany
   text: "/ServerInfo/Guidebook/Service/Botany.xml"
-  children:
-  - CapibaraBotanyGenetics
 
 - type: guideEntry
   id: Chef

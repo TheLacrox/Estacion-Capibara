@@ -14,7 +14,6 @@
     - SpaceTrafficControlFriendlyEventScheduler
     - BasicRoundstartVariation
 
-
 - type: gamePreset
   id: KesslerSyndrome
   alias:
@@ -54,7 +53,6 @@
     - Changeling # Goobstation - changeling playtest
     - SpaceTrafficControlEventScheduler
     - BasicRoundstartVariation
-
 
 - type: gamePreset
   id: AllerAtOnce
@@ -101,7 +99,6 @@
   - MeteorSwarmScheduler
   - SpaceTrafficControlEventScheduler
   - BasicRoundstartVariation
-
 
 - type: gamePreset
   id: Greenshift
