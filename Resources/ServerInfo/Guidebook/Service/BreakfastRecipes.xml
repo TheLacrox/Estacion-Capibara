@@ -8,6 +8,6 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 ¡Una forma maravillosa de empezar un turno! O quizás, para agasajar a la tripulación con un brunch a mitad de turno.
 
-<GuideMicrowaveGroupEmbed Group="Breakfast"/>
+<GuideMealGroupEmbed Group="Breakfast"/>
 
 </Document>

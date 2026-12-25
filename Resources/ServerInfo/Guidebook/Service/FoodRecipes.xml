@@ -4,53 +4,8 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 <Document>
 
-# Recetas de Microondas
+# Recetas
 
-Esta es la última versión publicada de la colección de recetas de la Cocina de Cuisine del Comando Central de NanoTrasen para que los chefs de las naves de NanoTrasen las preparen.
-
-## Pizzas
-<GuideMicrowaveGroupEmbed Group="Pizza"/>
-
-## Cocina Salada
-<GuideMicrowaveGroupEmbed Group="Savory"/>
-
-## Panes
-<GuideMicrowaveGroupEmbed Group="Breads"/>
-
-## Desayunos
-<GuideMicrowaveGroupEmbed Group="Breakfast"/>
-
-## Comidas de Polilla
-<GuideMicrowaveGroupEmbed Group="Moth"/>
-
-## Pastas y Fideos
-<GuideMicrowaveGroupEmbed Group="Pasta"/>
-
-## Repostería y Postres
-<GuideMicrowaveGroupEmbed Group="Dessert"/>
-
-## Sopas y Guisos
-<GuideMicrowaveGroupEmbed Group="Soup"/>
-
-## Tartas y Pasteles
-<GuideMicrowaveGroupEmbed Group="Pie"/>
-
-## Barritas y Galletas
-<GuideMicrowaveGroupEmbed Group="BarsAndCookies"/>
-
-## Pasteles
-<GuideMicrowaveGroupEmbed Group="Cake"/>
-
-## Ensaladas
-<GuideMicrowaveGroupEmbed Group="Salad"/>
-
-## Medicinales
-<GuideMicrowaveGroupEmbed Group="Medicinal"/>
-
-## Otros
-<GuideMicrowaveGroupEmbed Group="Other"/>
-
-## Secretas
-<GuideMicrowaveGroupEmbed Group="Secret"/>
+Esta es la última versión publicada de la colección de recetas de la Cocina de Cuisine del Comando Central de NanoTrasen para que los chefs de las naves de NanoTrasen las preparen. Cada categoría tiene su propia página.
 
 </Document>

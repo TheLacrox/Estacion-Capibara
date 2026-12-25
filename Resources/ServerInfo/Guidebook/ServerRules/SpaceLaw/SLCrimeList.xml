@@ -145,6 +145,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Falsificación de Moneda
       </Box>
     </ColorBox>
     <ColorBox Color="#453a59">
@@ -187,6 +188,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Impago de Multa
       </Box>
     </ColorBox>
     <ColorBox Color="#4d2e2e">
@@ -278,10 +280,13 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
   [bold]Cualquier tiempo total en celda que supere los 10 minutos será reducido para ajustarse a ese límite.[/bold]
 
+  - Multas: los delitos de Grado I y II son multables. En lugar de enviar a la celda, Seguridad puede emitir una multa como castigo. La multa debe pagarse en la consola de multas en un plazo de 5 minutos; de lo contrario, la persona pasará a estar en busca y captura por el delito original más Impago de Multa.
+
   [bold]La prisión permanente puede imponerse a tripulantes excepcionalmente problemáticos con criterio razonable, incluso si el delito máximo no contempla la permanente.[/bold]
 
   ## Grado I
   - Para delitos menores, soluciona el problema y advierte a la persona de que no reincida; si vuelve a cometer el delito en una fecha posterior, puede ser preferible aplicar tiempo en celda.
+  - [bold]Multable:[/bold] los delitos de Grado I, excepto Impago de Multa, pueden castigarse con una multa en lugar de tiempo en celda.
   <Table Columns="5">
     <ColorBox>
       <Box>
@@ -433,10 +438,36 @@ SPDX-License-Identifier: AGPL-3.0-or-later
        I-V
       </Box>
     </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Impago de Multa
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        1:00
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        No pagar una multa de Seguridad antes de que venza.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Cuando vence una multa, el sistema pone a la persona en busca y captura por el delito original y por este. Este delito no puede multarse.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+       I-VI
+      </Box>
+    </ColorBox>
   </Table>
 
   ## Grado II
   - Dependiendo de la situación, puede ser preferible emitir una advertencia en lugar de proceder a la detención.
+  - [bold]Multable:[/bold] los delitos de Grado II pueden castigarse con una multa en lugar de tiempo en celda.
   <Table Columns="5">
     <ColorBox>
       <Box>
@@ -947,6 +978,31 @@ SPDX-License-Identifier: AGPL-3.0-or-later
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
         IV-III
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Falsificación de Moneda
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        10:00
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Falsificar spesos, o gastar, intercambiar o poseer spesos falsos a sabiendas.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        Los spesos falsos son contrabando mayor y deben confiscarse y destruirse.
+      </Box>
+    </ColorBox>
+    <ColorBox>
+      <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
+        IV-IV
       </Box>
     </ColorBox>
   </Table>
