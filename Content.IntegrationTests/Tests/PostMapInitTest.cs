@@ -162,7 +162,7 @@ namespace Content.IntegrationTests.Tests
             // order this list alphabetically, mark dev maps
               //"Amber", kill
               "Atlas",
-              "AtlasUpgraded",  // Capibara - our active pool map
+              "AtlasUpgraded",  // Capibara
               "Bagel",
              //  "Barratry", kill memory concerns
               "Box",            // Not in pool
