@@ -5,7 +5,7 @@ meta:
   forkId: ""
   forkVersion: ""
   time: 03/05/2026 21:02:43
-  entityCount: 9255
+  entityCount: 9276
 maps:
 - 1
 grids:
@@ -5223,6 +5223,31 @@ entities:
     - type: Transform
       pos: -48.563347,7.369644
       parent: 2
+- proto: Atm
+  entities:
+  - uid: 79432
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: -0.5,4.5
+      parent: 2
+  - uid: 79433
+    components:
+    - type: Transform
+      pos: -34.5,18.5
+      parent: 2
+  - uid: 79434
+    components:
+    - type: Transform
+      rot: 1.5707963267948966 rad
+      pos: 12.5,-20.5
+      parent: 2
+  - uid: 79435
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: -23.5,-7.5
+      parent: 2
 - proto: AtmosDeviceFanDirectional
   entities:
   - uid: 266
@@ -5688,6 +5713,13 @@ entities:
     components:
     - type: Transform
       pos: -52.5,-4.5
+      parent: 2
+- proto: Autoclave
+  entities:
+  - uid: 79446
+    components:
+    - type: Transform
+      pos: 9.5,-4.5
       parent: 2
 - proto: BannerNanotrasen
   entities:
@@ -18216,36 +18248,6 @@ entities:
     - type: Transform
       pos: 36.535454,2.5510066
       parent: 2
-- proto: CapibaraATM
-  entities:
-  - uid: 9250
-    components:
-    - type: Transform
-      pos: -4.5,5.5
-      parent: 2
-  - uid: 9251
-    components:
-    - type: Transform
-      pos: -34.5,17.5
-      parent: 2
-  - uid: 9252
-    components:
-    - type: Transform
-      pos: 16.5,-21.5
-      parent: 2
-  - uid: 9253
-    components:
-    - type: Transform
-      pos: -25.5,-4.5
-      parent: 2
-- proto: CapibaraSalaryConsole
-  entities:
-  - uid: 9254
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 26.5,-4.5
-      parent: 2
 - proto: CapsaicinDispenser
   entities:
   - uid: 3144
@@ -21683,6 +21685,13 @@ entities:
     - type: Transform
       pos: 32.5,10.5
       parent: 2
+- proto: ComputerTicketConsole
+  entities:
+  - uid: 79443
+    components:
+    - type: Transform
+      pos: 6.5,7.5
+      parent: 2
 - proto: ConveyorBelt
   entities:
   - uid: 3369
@@ -21787,6 +21796,13 @@ entities:
     - type: Transform
       rot: 3.141592653589793 rad
       pos: -18.5,26.5
+      parent: 2
+- proto: CookingSoupPot
+  entities:
+  - uid: 79459
+    components:
+    - type: Transform
+      pos: -16.5,-3.4
       parent: 2
 - proto: CorporateCircuitBoard
   entities:
@@ -22029,6 +22045,13 @@ entities:
     components:
     - type: Transform
       pos: -43.5,-20.5
+      parent: 2
+- proto: CuttingBoard
+  entities:
+  - uid: 79458
+    components:
+    - type: Transform
+      pos: -15.5,1.3
       parent: 2
 - proto: d6Dice
   entities:
@@ -25928,6 +25951,11 @@ entities:
       parent: 2
     - type: Fixtures
       fixtures: {}
+  - uid: 79450
+    components:
+    - type: Transform
+      pos: -39.5,-17.5
+      parent: 2
 - proto: FloorTileItemCarpetClown
   entities:
   - uid: 4057
@@ -37861,6 +37889,13 @@ entities:
       rot: -1.5707963267948966 rad
       pos: -0.5,22.5
       parent: 2
+- proto: GlobalMaterialSilo
+  entities:
+  - uid: 7206
+    components:
+    - type: Transform
+      pos: -18.5,13.5
+      parent: 2
 - proto: GravityGenerator
   entities:
   - uid: 5671
@@ -40651,6 +40686,20 @@ entities:
       rot: -1.5707963267948966 rad
       pos: -66.5,-10.5
       parent: 2
+- proto: GuestPassTerminal
+  entities:
+  - uid: 79444
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: 29.5,-4.5
+      parent: 2
+  - uid: 79445
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: 37.5,-0.5
+      parent: 2
 - proto: GunSafeLaserCarbine
   entities:
   - uid: 6149
@@ -41204,9 +41253,37 @@ entities:
     - type: Transform
       pos: -21.5,7.5
       parent: 2
-- proto: KitchenElectricGrill
+- proto: KitchenCoffeemaker
   entities:
-  - uid: 6219
+  - uid: 79457
+    components:
+    - type: Transform
+      pos: -14.5,-3.5
+      parent: 2
+- proto: KitchenDeepFryer
+  entities:
+  - uid: 79454
+    components:
+    - type: Transform
+      pos: -14.5,3.5
+      parent: 2
+- proto: KitchenDryingRack
+  entities:
+  - uid: 79455
+    components:
+    - type: Transform
+      pos: -16.5,6.5
+      parent: 2
+- proto: KitchenFoodProcessor
+  entities:
+  - uid: 79456
+    components:
+    - type: Transform
+      pos: -15.5,0.5
+      parent: 2
+- proto: KitchenGriddle
+  entities:
+  - uid: 79451
     components:
     - type: Transform
       pos: -15.5,-1.5
@@ -41231,6 +41308,13 @@ entities:
     components:
     - type: Transform
       pos: 15.5,19.5
+      parent: 2
+- proto: KitchenOven
+  entities:
+  - uid: 79452
+    components:
+    - type: Transform
+      pos: -14.5,-1.5
       parent: 2
 - proto: KitchenReagentGrinder
   entities:
@@ -41281,6 +41365,13 @@ entities:
     components:
     - type: Transform
       pos: -15.5,7.5
+      parent: 2
+- proto: KitchenStove
+  entities:
+  - uid: 79453
+    components:
+    - type: Transform
+      pos: -14.5,-2.5
       parent: 2
 - proto: Lamp
   entities:
@@ -41887,6 +41978,28 @@ entities:
       parent: 2
     - type: Physics
       canCollide: False
+- proto: MaterialDispenser
+  entities:
+  - uid: 79436
+    components:
+    - type: Transform
+      pos: -13.5,15.5
+      parent: 2
+  - uid: 79437
+    components:
+    - type: Transform
+      pos: -20.5,-6.5
+      parent: 2
+  - uid: 79438
+    components:
+    - type: Transform
+      pos: 14.5,3.5
+      parent: 2
+  - uid: 79439
+    components:
+    - type: Transform
+      pos: -29.5,4.5
+      parent: 2
 - proto: MaterialDurathread
   entities:
   - uid: 6305
@@ -41896,13 +42009,6 @@ entities:
       parent: 2
     - type: Physics
       canCollide: False
-- proto: MaterialSilo
-  entities:
-  - uid: 7206
-    components:
-    - type: Transform
-      pos: -18.5,13.5
-      parent: 2
 - proto: MaterialWoodPlank
   entities:
   - uid: 6307
@@ -47328,26 +47434,6 @@ entities:
       rot: 3.141592653589793 rad
       pos: -45.50386,5.5666485
       parent: 2
-    - type: Tag
-      tags:
-      - Sheet
-      - IgnoreBindSoul
-    - type: MindContainer
-    - type: InputMover
-    - type: MobMover
-    - type: MovementSpeedModifier
-    - type: Speech
-      suffixSpeechVerbs:
-        chat-speech-verb-suffix-exclamation-strong: DefaultExclamationStrong
-        chat-speech-verb-suffix-exclamation: DefaultExclamation
-        chat-speech-verb-suffix-question: DefaultQuestion
-        chat-speech-verb-suffix-stutter: DefaultStutter
-        chat-speech-verb-suffix-mumble: DefaultMumble
-      allowedEmotes: []
-    - type: Emoting
-    - type: Examiner
-    - type: Eye
-    - type: TypingIndicator
   - uid: 7151
     components:
     - type: Transform
@@ -47451,6 +47537,14 @@ entities:
     components:
     - type: Transform
       pos: -25.5,21.5
+      parent: 2
+- proto: Shower
+  entities:
+  - uid: 79449
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: -39.5,-17.5
       parent: 2
 - proto: ShuttersNormalOpen
   entities:
@@ -48908,6 +49002,12 @@ entities:
     - type: Transform
       rot: -1.5707963267948966 rad
       pos: -14.5,-0.5
+      parent: 2
+  - uid: 79447
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: 8.5,-5.5
       parent: 2
 - proto: SinkEmpty
   entities:
@@ -51397,11 +51497,6 @@ entities:
     - type: Transform
       pos: -15.5,1.5
       parent: 2
-  - uid: 7690
-    components:
-    - type: Transform
-      pos: -15.5,-1.5
-      parent: 2
   - uid: 7691
     components:
     - type: Transform
@@ -52227,6 +52322,23 @@ entities:
     - type: Transform
       pos: -7.533994,15.330118
       parent: 2
+- proto: TrashRecycler
+  entities:
+  - uid: 79440
+    components:
+    - type: Transform
+      pos: -13.5,13.5
+      parent: 2
+  - uid: 79441
+    components:
+    - type: Transform
+      pos: 13.5,3.5
+      parent: 2
+  - uid: 79442
+    components:
+    - type: Transform
+      pos: -29.5,5.5
+      parent: 2
 - proto: TubaInstrument
   entities:
   - uid: 7831
@@ -52449,10 +52561,10 @@ entities:
       parent: 2
 - proto: VendingMachineChefDrobe
   entities:
-  - uid: 7857
+  - uid: 79431
     components:
     - type: Transform
-      pos: -14.5,3.5
+      pos: -14.5,6.5
       parent: 2
 - proto: VendingMachineChefvend
   entities:
@@ -52482,9 +52594,6 @@ entities:
     - type: Transform
       pos: 38.5,4.5
       parent: 2
-    - type: VendingMachinePrice
-      itemPrices: {}
-      defaultPrice: 8
   - uid: 7862
     components:
     - type: MetaData
@@ -52492,9 +52601,6 @@ entities:
     - type: Transform
       pos: -30.5,-3.5
       parent: 2
-    - type: VendingMachinePrice
-      itemPrices: {}
-      defaultPrice: 8
 - proto: VendingMachineClothing
   entities:
   - uid: 7863
@@ -52514,17 +52620,11 @@ entities:
     - type: Transform
       pos: -43.5,21.5
       parent: 2
-    - type: VendingMachinePrice
-      itemPrices: {}
-      defaultPrice: 5
   - uid: 7865
     components:
     - type: Transform
       pos: 39.5,4.5
       parent: 2
-    - type: VendingMachinePrice
-      itemPrices: {}
-      defaultPrice: 5
   - uid: 7866
     components:
     - type: MetaData
@@ -52532,17 +52632,11 @@ entities:
     - type: Transform
       pos: 17.5,16.5
       parent: 2
-    - type: VendingMachinePrice
-      itemPrices: {}
-      defaultPrice: 5
   - uid: 7867
     components:
     - type: Transform
       pos: -25.5,-9.5
       parent: 2
-    - type: VendingMachinePrice
-      itemPrices: {}
-      defaultPrice: 5
   - uid: 7868
     components:
     - type: MetaData
@@ -52550,9 +52644,6 @@ entities:
     - type: Transform
       pos: 15.5,-0.5
       parent: 2
-    - type: VendingMachinePrice
-      itemPrices: {}
-      defaultPrice: 5
   - uid: 7869
     components:
     - type: MetaData
@@ -52560,9 +52651,6 @@ entities:
     - type: Transform
       pos: -6.5,-6.5
       parent: 2
-    - type: VendingMachinePrice
-      itemPrices: {}
-      defaultPrice: 5
 - proto: VendingMachineColaRed
   entities:
   - uid: 401
@@ -52738,9 +52826,6 @@ entities:
     - type: Transform
       pos: 20.5,-14.5
       parent: 2
-    - type: VendingMachinePrice
-      itemPrices: {}
-      defaultPrice: 5
 - proto: VendingMachineTankDispenserEngineering
   entities:
   - uid: 7894
@@ -58935,6 +59020,13 @@ entities:
     components:
     - type: Transform
       pos: 8.5,22.5
+      parent: 2
+- proto: WashingMachine
+  entities:
+  - uid: 79448
+    components:
+    - type: Transform
+      pos: -38.5,-17.5
       parent: 2
 - proto: WaterCooler
   entities:
